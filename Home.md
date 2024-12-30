@@ -1,1 +1,1 @@
-moved to [here](https://github.com/Over3dge/overclocked/wiki)
+## This page has been moved to [here](https://codeberg.org/3ra/overclocked/wiki)
